@@ -63,7 +63,7 @@ end
 
 gem "ollama-client"
 gem "ruby_llm", "~> 1.16.0"
-gem "DhanHQ", "~> 3.3"
+gem "DhanHQ", "~> 4.1"
 gem "httparty"
 gem "rack-attack"
 gem "pagy", "~> 9.3"
